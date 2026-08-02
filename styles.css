@@ -16,6 +16,7 @@ p {
 header {
     border-bottom: 1px solid #000000;
     padding: 1.5rem 2rem;
+    background-color: #c515c5;
 }
 nav a {
     color: #000000;
